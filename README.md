@@ -6,4 +6,4 @@ My exercises from GitHub's *Introduction to Java* course, covering classes, meth
 
 ---
 
-**Namrata Datta** · Data Analyst, Auckland · [Portfolio](https://namratadatta04.github.io/namratadatta/) · [LinkedIn](https://www.linkedin.com/in/namrata-datta-9503431b4/) · [All projects](https://github.com/NamrataDatta04)
+**Namrata Datta** · Data Analyst, Auckland · [Portfolio](https://namratadatta04.github.io/) · [LinkedIn](https://www.linkedin.com/in/namrata-datta-9503431b4/) · [All projects](https://github.com/NamrataDatta04)
